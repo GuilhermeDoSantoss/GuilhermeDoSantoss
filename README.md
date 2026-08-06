@@ -180,7 +180,7 @@ I try to hold my own code to the same standard I'd expect reviewing someone else
 
 > **Latest Certifications**
 
-- 🎓 Claude AI Courses — **Anthropic** (Professor Michael Pogrebinsky)
+- 🎓 Claude AI Courses — **Anthropic**
 - 🎓 FIAP — *in progress*
 - 🎓 AWS Certification — *planned*
 
