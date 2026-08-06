@@ -98,7 +98,7 @@ A complete digital ordering system built to solve a real, everyday problem for a
 - ✅ WhatsApp Cloud API integration for customer notifications
 - ✅ Centralized, structured exception handling
 
-> 🔗 **[[View full project & documentation](https://github.com/GuilhermeDoSantoss/pedacinho-de-maria) →](#)** <!-- substitua pelo link do repositório -->
+> 🔗 **[View full project & documentation](https://github.com/GuilhermeDoSantoss/pedacinho-de-maria)** <!-- substitua pelo link do repositório -->
 
 <br/>
 
