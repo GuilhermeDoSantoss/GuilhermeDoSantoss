@@ -1,18 +1,3 @@
-<!--
-  ============================================================
-  ANTES DE PUBLICAR — substitua estes valores no arquivo todo:
-
-  SEU_USUARIO_GITHUB   → seu username do GitHub (ex.: guilhermedossantos)
-  SEU_LINKEDIN          → seu usuário do LinkedIn (ex.: guilherme-dos-santos-dev)
-  SEU_EMAIL             → seu e-mail de contato
-  SEU_NOME_COMPLETO     → seu nome, como já usado no projeto: Guilherme dos Santos
-
-  Os widgets de GitHub Stats, Streak, Trophy e o contador de
-  visitas só funcionam com um usuário real do GitHub — por isso
-  não inventei um valor aqui. Busque e substitua "SEU_USUARIO_GITHUB"
-  em todo o arquivo antes de publicar.
-  ============================================================
--->
 
 <div align="center">
 
@@ -40,33 +25,34 @@
 
 ## 👋 About Me
 
-I'm a **Software Engineer** with a strong focus on **Java backend development** and a genuine interest in **software architecture** — not architecture for its own sake, but as the discipline that decides whether a system can still be maintained a year from now by someone who isn't me.
+I'm a **Software Engineer** with a strong focus on **Java backend development** and a genuine interest in **software architecture** not architecture for its own sake, but as the discipline that decides whether a system can still be maintained a year from now by someone who isn't me.
 
 A few things that describe how I work:
 
-- 🧱 I care about **building scalable, well-layered applications** — Clean Architecture, clear separation of concerns, and code that documents *why* a decision was made, not just *what* it does.
-- ☕ **Java + Spring Boot** is where I'm strongest, but I don't treat the backend as an island — I follow the request all the way from the database to the browser.
-- ☁️ I'm actively growing into **Cloud and DevOps** — containerizing applications with Docker, deploying to production, and thinking about infrastructure as part of the design, not an afterthought.
-- 🤖 I'm exploring **AI-assisted engineering workflows** as a working practice, not a novelty — using it the way a senior engineer uses any tool: to move faster without lowering the bar.
-- 📚 I'm always studying — new tools are worth learning when they solve a real constraint, not because they're trending.
-- 🎯 What actually motivates me is **solving real problems with software** — see the project below, which exists because of a real bottleneck in a real small business, not as a portfolio exercise.
+- 🧱 I care about **building scalable, well-layered applications** - Clean Architecture, clear separation of concerns, and code that documents *why* a decision was made, not just *what* it does.
+- ☕ **Java + Spring Boot** is where I'm strongest, but I don't treat the backend as an island - I follow the request all the way from the database to the browser.
+- ☁️ I'm actively growing into **Cloud and DevOps** - containerizing applications with Docker, deploying to production, and thinking about infrastructure as part of the design, not an afterthought.
+- 🤖 I'm exploring **AI-assisted engineering workflows** as a working practice, not a novelty - using it the way a senior engineer uses any tool: to move faster without lowering the bar.
+- 📚 I'm always studying - new tools are worth learning when they solve a real constraint, not because they're trending.
+- 🎯 What actually motivates me is **solving real problems with software** - see the project below, which exists because of a real bottleneck in a real small business, not as a portfolio exercise.
 
 <br/>
 
 ## 🚀 Featured Project
 
-### Pedacinho de Maria — Restaurant Digital Ordering System
+### Pedacinhos de Maria - Restaurant Ordering & Operations System
 
-A complete digital ordering system built to solve a real, everyday problem for a small family restaurant: customers had to be told the menu out loud, one by one, every single day, and the kitchen depended entirely on someone physically walking the order over. This project replaces that with a QR-code menu, a live kitchen dashboard, and real-time order synchronization — currently deployed and in use.
+A complete ordering and operations system built to solve a real, everyday problem for a small family restaurant: customers had to be told the menu out loud, one by one, every single day, and the kitchen depended entirely on someone physically walking the order over. What started as a QR-code menu grew into a full system with a live kitchen dashboard, staff accounts with role-based access approved by the owner, and real-time order synchronization currently deployed and in use.
 
 **What it does:**
-- 📱 Digital menu accessed via **QR Code** at the table — always up to date, nothing hardcoded
-- 🛒 Customer builds the order end-to-end: dish, side, extras, drinks, pickup time, payment
+- 📱 Digital menu accessed via **QR Code** at the table - always up to date, nothing hardcoded, no login required for customers
+- 🛒 Customer builds the order end-to-end: dish, side, extras, drinks, pickup time, payment method
 - 👨‍🍳 **Kitchen Dashboard** receives every order instantly, no page refresh
-- 🔌 **Real-time communication** via WebSocket/STOMP — order status changes propagate live in both directions
-- 📲 WhatsApp Cloud API integration for automatic "order ready" notifications *(recently shipped)*
-- 🐳 Fully **Dockerized**, deployed on Render as three independent services (backend + two static frontends)
-- 🧪 Backend covered by **JUnit 5 + Mockito**, with centralized exception handling and a documented Clean Architecture per domain module
+- 🔐 **JWT authentication + Spring Security**, with two roles (kitchen staff vs. owner) and an internal admin panel where the owner approves or rejects new staff accounts
+- 🔌 **Real-time communication** via WebSocket/STOMP - order status changes propagate live, both to the kitchen and to the customer's own tracking screen
+- 📲 WhatsApp Cloud API integration for manually-triggered "order ready" notifications
+- 🐳 **Dockerized backend**, deployed on Render, alongside four independent, framework-free static frontends (Landing, Customer, Kitchen, Admin)
+- 🧪 Backend covered by **JUnit 5 + Mockito**, with centralized exception handling and a modular, feature-based organization (auth, menu, order)
 
 #### Tech Stack
 
@@ -75,6 +61,7 @@ A complete digital ordering system built to solve a real, everyday problem for a
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket_%2F_STOMP-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -86,19 +73,21 @@ A complete digital ordering system built to solve a real, everyday problem for a
 
 #### Features
 
-- ✅ QR Code digital menu
-- ✅ Real-time Kitchen Dashboard
+- ✅ QR Code digital menu, no login required for customers
+- ✅ Real-time Kitchen Dashboard with live order queue
 - ✅ Live order status updates (WebSocket/STOMP)
+- ✅ JWT authentication with role-based access (staff vs. owner)
+- ✅ Internal admin panel for approving/rejecting staff accounts
 - ✅ REST API with OpenAPI/Swagger documentation
-- ✅ Dockerized, multi-service deployment
+- ✅ Dockerized backend deployment on Render
 - ✅ MongoDB Atlas with TTL-indexed data retention
-- ✅ Responsive design across two independent frontends
+- ✅ Four independent, framework-free frontends
 - ✅ Unit tests with JUnit 5 + Mockito
-- ✅ Layered / Clean Architecture per domain module
-- ✅ WhatsApp Cloud API integration for customer notifications
+- ✅ Modular, feature-based backend organization (auth, menu, order)
+- ✅ WhatsApp Cloud API integration for order-ready notifications
 - ✅ Centralized, structured exception handling
 
-> 🔗 **[View full project & documentation](https://github.com/GuilhermeDoSantoss/pedacinho-de-maria)** <!-- substitua pelo link do repositório -->
+> 🔗 **[View full project & documentation](https://github.com/GuilhermeDoSantoss/pedacinho-de-maria)**
 
 <br/>
 
@@ -180,7 +169,6 @@ I try to hold my own code to the same standard I'd expect reviewing someone else
 
 > **Latest Certifications**
 
-- 🎓 Claude AI Courses — **Anthropic**
 - 🎓 FIAP — *in progress*
 - 🎓 AWS Certification — *planned*
 
